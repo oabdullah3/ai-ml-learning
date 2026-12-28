@@ -1,8 +1,14 @@
 # AI & Machine Learning Portfolio
 
-A curated collection of coursework and industry projects spanning classical ML, natural-language processing, network science, and production-grade automation tooling.
+Machine learning, NLP and automation projects, from university coursework to tools I built during an internship.
 
-Built by **Me** in for different purposes, projects, tasks.
+**Start here:**
+
+- [**email-classification**](industry/email-classification): finds the hotline emails that went to the wrong department and need reassigning, with 94% accuracy on 262 real emails.
+- [**agent-clis**](industry/agentic-automation/agent-clis): Jira, Confluence and GitLab command-line tools for AI agents, where every change waits for a human to approve it.
+- [**friendship-network-analysis**](coursework/friendship-network-analysis): how a friendship network is structured, and whether being central in it goes with feeling better.
+
+Two bigger projects have their own repos: [ai-edit-localization](https://github.com/oabdullah3/ai-edit-localization), which finds the pixels an AI editor changed, and [literature-review-agent](https://github.com/oabdullah3/literature-review-agent), which reviews new arXiv papers on any topic.
 
 ---
 
